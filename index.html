@@ -1,0 +1,1000 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Phengile Aluminium &amp; Steel Engineerings | Harare's Premier Metal Fabrication &amp; Structural Contractors</title>
+    
+    <!-- Tailwind CSS via CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            blue: '#0056b3',         /* Deep Architectural Cobalt Blue */
+                            blueGlow: '#2563eb',     /* Luminous Neon Blue */
+                            dark: '#0a0c10',         /* Deep Space Matte Black */
+                            slateCard: '#111622',    /* Translucent Slate Glass */
+                            base: '#fafafa',         /* Warm Alabaster White */
+                            border: '#e2e8f0'        /* Calibrated Silver-Matte Divider */
+                        }
+                    },
+                    fontFamily: {
+                        display: ['Sora', 'sans-serif'],
+                        body: ['Inter', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- Google Fonts & Lucide Icons -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Sora:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--brand-base);
+            color: #0c0f1d;
+            -webkit-font-smoothing: antialiased;
+            background-image: 
+                radial-gradient(rgba(0, 86, 179, 0.03) 1.5px, transparent 1.5px),
+                radial-gradient(rgba(10, 12, 16, 0.015) 1.5px, transparent 1.5px);
+            background-size: 50px 50px;
+            background-position: 0 0, 25px 25px;
+        }
+
+        /* Distortion-Free Before/After Slider */
+        .slider-wrapper {
+            position: relative;
+            width: 100%;
+            aspect-ratio: 4/3;
+            border-radius: 24px;
+            overflow: hidden;
+            border: 1px solid #cbd5e1;
+            box-shadow: 0 20px 50px rgba(0, 86, 179, 0.08);
+        }
+
+        .slider-image {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            user-select: none;
+            pointer-events: none;
+        }
+
+        .slider-image.before {
+            z-index: 1;
+        }
+
+        .slider-image.after {
+            width: 50%;
+            z-index: 2;
+            overflow: hidden;
+            border-right: 2.5px solid #0056b3;
+        }
+
+        .slider-image img {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+
+        .slider-image.after img {
+            width: 100%;
+            max-width: none;
+        }
+
+        .slider-control {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            opacity: 0;
+            cursor: ew-resize;
+            z-index: 10;
+        }
+
+        .slider-line {
+            position: absolute;
+            top: 0;
+            bottom: 0;
+            left: 50%;
+            width: 2px;
+            background-color: #0056b3;
+            z-index: 5;
+            pointer-events: none;
+        }
+
+        .slider-line::after {
+            content: "↔";
+            color: #ffffff;
+            font-family: 'Sora', sans-serif;
+            font-weight: bold;
+            font-size: 16px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 44px;
+            height: 44px;
+            background-color: #0056b3;
+            border-radius: 50%;
+            box-shadow: 0 4px 20px rgba(0, 86, 179, 0.4);
+            border: 2px solid #ffffff;
+        }
+
+        /* Glassmorphism Navigation */
+        .glass-nav {
+            background-color: rgba(250, 250, 250, 0.9);
+            backdrop-filter: blur(16px);
+            border-bottom: 1.5px solid #e2e8f0;
+        }
+
+        /* Custom Scrollbar */
+        .custom-scroll::-webkit-scrollbar {
+            width: 4px;
+        }
+        .custom-scroll::-webkit-scrollbar-thumb {
+            background: #0056b3;
+            border-radius: 4px;
+        }
+
+        .transition-custom {
+            transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+    </style>
+</head>
+<body class="selection:bg-brand-blue selection:text-white">
+
+    <!-- Header Navigation -->
+    <header class="navbar glass-nav sticky top-0 z-50 py-4 shadow-sm">
+        <div class="container mx-auto px-6 md:px-8">
+            <div class="nav-container flex justify-between items-center">
+                <a href="#" class="logo-block flex items-center gap-3">
+                    <!-- Natively Traced Bespoke SVG Logo Badge -->
+                    <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" class="w-16 h-16 shrink-0">
+                        <circle cx="100" cy="100" r="95" fill="none" stroke="#000000" stroke-width="2.5" />
+                        <g transform="translate(0, 5)">
+                            <path d="M 64 34 L 99 26 L 99 114 L 64 105 Z" fill="none" stroke="#000000" stroke-width="6.5" stroke-linejoin="round" />
+                            <circle cx="88" cy="71" r="5.5" fill="#0056b3" />
+                            <path d="M 103 26 L 136 34 L 136 105 L 103 114 Z" fill="none" stroke="#000000" stroke-width="6.5" stroke-linejoin="round" />
+                            <path d="M 103 68 L 136 68" stroke="#000000" stroke-width="6.5" />
+                            <path d="M 120 30 L 120 109" stroke="#000000" stroke-width="6.5" />
+                        </g>
+                    </svg>
+                    <div class="flex flex-col">
+                        <span class="font-display font-black text-lg tracking-wider text-brand-dark leading-tight uppercase">Phengile</span>
+                        <span class="font-display text-[9px] font-extrabold tracking-widest text-brand-blue uppercase">Aluminium &amp; Steel</span>
+                    </div>
+                </a>
+                <nav class="nav-links hidden md:flex items-center gap-8">
+                    <a href="#capabilities" class="nav-link text-sm font-bold text-slate-500 hover:text-brand-blue transition-custom">Specialties</a>
+                    <a href="#spec-builder" class="nav-link text-sm font-bold text-slate-500 hover:text-brand-blue transition-custom">Dynamic Estimator</a>
+                    <a href="#portfolio" class="nav-link text-sm font-bold text-slate-500 hover:text-brand-blue transition-custom">Portfolio</a>
+                    <div class="live-status-pill inline-flex items-center gap-2 bg-emerald-50 text-emerald-600 border border-emerald-200 px-4 py-1.5 rounded-full text-xs font-extrabold uppercase tracking-wide">
+                        <span class="status-dot"></span>
+                        SAZ Certified
+                    </div>
+                </nav>
+                <div>
+                    <a href="#spec-builder" class="nav-cta hidden sm:inline-block bg-brand-blue text-white px-6 py-2.5 rounded-sm text-sm font-extrabold tracking-wide hover:bg-brand-blueGlow hover:translate-y-[-2px] transition-custom">Get Instant Quote</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero / Main Showcase Section -->
+    <section class="hero-section py-16 md:py-24">
+        <div class="container mx-auto px-6 md:px-8 hero-grid grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+            <div class="hero-content lg:col-span-7 flex flex-col gap-8">
+                <span class="hero-badge self-start bg-blue-50 text-brand-blue border border-blue-100 px-4 py-1.5 rounded-full text-xs font-extrabold uppercase tracking-wider">AWS D1.1 Welding Standard Compliant</span>
+                <h1 class="hero-title text-4xl sm:text-5xl lg:text-6xl font-extrabold text-brand-dark leading-tight">Leading steel fabrication. <span class="text-brand-blue font-black block">Seamless installation.</span></h1>
+                <p class="hero-description text-base sm:text-lg text-slate-500 max-w-xl font-normal leading-relaxed">
+                    Phengile Aluminium &amp; Steel Engineerings designs, manufactures, and installs high-strength structural metal facades, secure industrial gates, and custom casement window assemblies across Harare.
+                </p>
+                <div class="hero-actions flex flex-wrap gap-4 items-center">
+                    <a href="#spec-builder" class="btn-primary bg-brand-blue text-white px-8 py-4 rounded-sm text-sm font-extrabold tracking-wide flex items-center gap-3 hover:bg-brand-blueGlow hover:border-brand-blueGlow transition-custom shadow-lg">
+                        Build Itemized Project Bid
+                        <i data-lucide="calculator" class="w-4 h-4"></i>
+                    </a>
+                    <a href="#capabilities" class="btn-outline border border-slate-200 bg-transparent text-brand-dark px-8 py-4 rounded-sm text-sm font-bold tracking-wide hover:bg-slate-50 transition-custom">Technical Specs</a>
+                </div>
+                
+                <!-- Performance Stats -->
+                <div class="hero-stats grid grid-cols-3 gap-6 pt-8 border-t border-slate-200">
+                    <div class="stat-box flex flex-col gap-1">
+                        <span class="stat-num text-3xl font-extrabold text-brand-blue">15<span>+</span></span>
+                        <span class="stat-label text-[10px] text-slate-400 font-bold uppercase tracking-wider">Years Active Experience</span>
+                    </div>
+                    <div class="stat-box flex flex-col gap-1">
+                        <span class="stat-num text-3xl font-extrabold text-brand-blue">3.5<span>kPa</span></span>
+                        <span class="stat-label text-[10px] text-slate-400 font-bold uppercase tracking-wider">SAZ Wind-Load Standard</span>
+                    </div>
+                    <div class="stat-box flex flex-col gap-1">
+                        <span class="stat-num text-3xl font-extrabold text-brand-blue">100<span>%</span></span>
+                        <span class="stat-label text-[10px] text-slate-400 font-bold uppercase tracking-wider">Bespoke Mill Calibrated</span>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Before / After Interactive Slide Showcase -->
+            <div class="lg:col-span-5">
+                <div class="slider-wrapper" id="slider-root">
+                    <div class="slider-image before">
+                        <img src="https://images.unsplash.com/photo-1590086782957-93c06ef21604?auto=format&fit=crop&w=1200&q=80" alt="Arid parched clay agricultural ground before irrigation" id="img-before" onerror="handleImageError(this, 'Raw Open Substrate Opening')">
+                        <span class="slider-label label-before">Unsecured Substrate Opening</span>
+                    </div>
+                    <div class="slider-image after" id="slider-after">
+                        <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=80" alt="Beautiful finished architectural aluminium window casings" id="img-after" onerror="handleImageError(this, 'Finished Double-Glazed Windows')">
+                        <span class="slider-label label-after">Phengile Powder-Coated Casing</span>
+                    </div>
+                    <input type="range" min="0" max="100" value="50" class="slider-control" id="slider-range" aria-label="Slide to compare unsecured aperture opening to finished professional casing installation">
+                    <div class="slider-line" id="slider-line"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Simulated Quality Operations Dashboard -->
+    <section class="live-ops-section bg-brand-dark text-white py-16">
+        <div class="container mx-auto px-6 md:px-8">
+            <div class="live-ops-header flex flex-col md:flex-row justify-between items-start md:items-center border-b border-slate-800 pb-6 mb-8 gap-4">
+                <h3 class="live-ops-title text-xl font-bold flex items-center gap-3">
+                    <i data-lucide="activity" class="w-6 h-6 text-brand-blue"></i>
+                    Live Structural Calibration &amp; Fleet Feeds [Harare Central]
+                </h3>
+                <span class="live-pulse-badge">
+                    <span class="status-dot"></span>
+                    Continuous Engineering Feed
+                </span>
+            </div>
+            
+            <div class="ops-grid grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <div class="ops-item bg-white/5 border border-white/10 rounded-md p-8 flex flex-col gap-3 hover:translate-y-[-4px] transition-custom hover:border-blue-500/30">
+                    <span class="ops-label text-xs font-bold text-slate-400 uppercase tracking-widest">Weld Shear Resistance</span>
+                    <span class="ops-value text-3xl font-extrabold text-white">410<span>MPa Avg</span></span>
+                    <span class="ops-status-sub inline-flex items-center gap-1.5 text-xs text-emerald-500 font-bold">AWS D1.1 Structural Standard</span>
+                </div>
+                <div class="ops-item bg-white/5 border border-white/10 rounded-md p-8 flex flex-col gap-3 hover:translate-y-[-4px] transition-custom hover:border-blue-500/30">
+                    <span class="ops-label text-xs font-bold text-slate-400 uppercase tracking-widest">Aluminium Profile Guage</span>
+                    <span class="ops-value text-3xl font-extrabold text-white">2.2<span>mm Thick</span></span>
+                    <span class="ops-status-sub inline-flex items-center gap-1.5 text-xs text-emerald-500 font-bold">Anodized Calibrated Run</span>
+                </div>
+                <div class="ops-item bg-white/5 border border-white/10 rounded-md p-8 flex flex-col gap-3 hover:translate-y-[-4px] transition-custom hover:border-blue-500/30">
+                    <span class="ops-label text-xs font-bold text-slate-400 uppercase tracking-widest">Wind Deflection Index</span>
+                    <span class="ops-value text-3xl font-extrabold text-white">3.5<span>kPa Limit</span></span>
+                    <span class="ops-status-sub inline-flex items-center gap-1.5 text-xs text-emerald-500 font-bold">SAZ ZWS Structural Certified</span>
+                </div>
+                <div class="ops-item bg-white/5 border border-white/10 rounded-md p-8 flex flex-col gap-3 hover:translate-y-[-4px] transition-custom hover:border-blue-500/30">
+                    <span class="ops-label text-xs font-bold text-slate-400 uppercase tracking-widest">Powder Coating Adhesion</span>
+                    <span class="ops-value text-3xl font-extrabold text-white">5B<span>Dry Adh</span></span>
+                    <span class="ops-status-sub inline-flex items-center gap-1.5 text-xs text-emerald-500 font-bold">ASTM D3359 Grid Standard</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Corporate Capabilities Section -->
+    <section class="capabilities-section py-16 md:py-24 bg-white border-b border-slate-200" id="capabilities">
+        <div class="container mx-auto px-6 md:px-8">
+            <div class="section-header text-center mb-16 max-w-3xl mx-auto">
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-brand-dark mb-4">Our Technical Specialties</h2>
+                <p class="text-brand-muted text-base">We design and manufacture high-strength precast steel frame components and architectural aluminium window casings according to exact local Harare soil deflection vectors.</p>
+            </div>
+            
+            <div class="capabilities-grid grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Cap 1 -->
+                <div class="capability-card bg-brand-base rounded-lg p-10 border border-slate-200 shadow-sm hover:translate-y-[-8px] hover:border-brand-blue transition-custom hover:shadow-lg">
+                    <div class="capability-icon-box bg-blue-50 text-brand-blue w-14 h-14 rounded-md flex items-center justify-center font-black text-lg border border-blue-100 mb-6">
+                        <i data-lucide="wrench" class="w-6 h-6"></i>
+                    </div>
+                    <h3 class="capability-title text-xl font-bold text-brand-dark mb-4">Steel Fabrication</h3>
+                    <p class="capability-desc text-slate-500 text-sm leading-relaxed">High-strength MIG/TIG structural steel welding, manufacturing precision structural roof trusses, and robust security perimeters.</p>
+                </div>
+                <!-- Cap 2 -->
+                <div class="capability-card bg-white rounded-lg p-10 border border-slate-200 shadow-sm hover:translate-y-[-8px] hover:border-brand-blue transition-custom hover:shadow-lg">
+                    <div class="capability-icon-box bg-blue-50 text-brand-blue w-14 h-14 rounded-md flex items-center justify-center font-black text-lg border border-blue-100 mb-6">
+                        <i data-lucide="layout-grid" class="w-6 h-6"></i>
+                    </div>
+                    <h3 class="capability-title text-xl font-bold text-brand-dark mb-4">Aluminium Casements</h3>
+                    <p class="capability-desc text-slate-500 text-sm leading-relaxed">Precision miter-cut, high-impact anodized aluminium window casing, and sliding patio doors designed for maximum specular insulation.</p>
+                </div>
+                <!-- Cap 3 -->
+                <div class="capability-card bg-white rounded-lg p-10 border border-slate-200 shadow-sm hover:translate-y-[-8px] hover:border-brand-blue transition-custom hover:shadow-lg">
+                    <div class="capability-icon-box bg-blue-50 text-brand-blue w-14 h-14 rounded-md flex items-center justify-center font-black text-lg border border-blue-100 mb-6">
+                        <i data-lucide="shield-check" class="w-6 h-6"></i>
+                    </div>
+                    <h3 class="capability-title text-xl font-bold text-brand-dark mb-4">Seamless Installation</h3>
+                    <p class="capability-desc text-slate-500 text-sm leading-relaxed">Full onsite calibration, secure concrete aperture anchoring, miter-joint sealing, and professional post-welding hot-dip galvanization.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Unique Asymmetric Architectural Process Timeline & Why Choose Us Section -->
+    <section class="process-section py-16 md:py-24 bg-brand-base border-b border-slate-200">
+        <div class="container mx-auto px-6 md:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-16 items-center">
+                <div class="lg:col-span-5 flex flex-col gap-6">
+                    <span class="hero-badge bg-blue-50 text-brand-blue w-fit px-4 py-1.5 rounded-full text-xs font-extrabold uppercase tracking-wider">Zero Tolerance Compaction</span>
+                    <h2 class="text-3xl font-extrabold text-brand-dark font-display leading-tight">The Phengile Fabrication Standards</h2>
+                    <p class="text-sm text-slate-500 leading-relaxed">
+                        We execute metal architectural installations through a rigorous, linear quality assurance workflow. From raw 6063-T6 architectural aluminium extrusion profile checks to on-site concrete anchor settings, our process eliminates structural play and deflection.
+                    </p>
+                    <p class="text-sm text-slate-500 leading-relaxed">
+                        We calibrate every joint using standard miter spacing, guaranteeing pristine watertight frames capable of resisting heavy storm water runoff pressures across Harare's varied seasonal climate.
+                    </p>
+                </div>
+                
+                <div class="lg:col-span-7 flex flex-col gap-8 relative border-l border-slate-200 pl-8 ml-4">
+                    <!-- Step 1 -->
+                    <div class="relative group">
+                        <div class="absolute -left-12 top-0 bg-brand-blue text-white w-8 h-8 rounded-full flex items-center justify-center font-black text-xs border border-white shadow-md">1</div>
+                        <h4 class="font-display font-extrabold text-base text-brand-dark mb-2">Bespoke Mill Calibration</h4>
+                        <p class="text-xs text-slate-500 leading-relaxed">Every extrusion is mill-checked to 2.2mm wall thickness tolerances, verifying the molecular alignment of architectural alloys before miter-cutting.</p>
+                    </div>
+                    <!-- Step 2 -->
+                    <div class="relative group">
+                        <div class="absolute -left-12 top-0 bg-brand-blue text-white w-8 h-8 rounded-full flex items-center justify-center font-black text-xs border border-white shadow-md">2</div>
+                        <h4 class="font-display font-extrabold text-base text-brand-dark mb-2">Precision TIG/MIG Fusion</h4>
+                        <p class="text-xs text-slate-500 leading-relaxed">Weld joints are fused under constant gas shield purges, achieving a certified shear resistance rating of 410MPa in accordance with AWS D1.1 standards.</p>
+                    </div>
+                    <!-- Step 3 -->
+                    <div class="relative group">
+                        <div class="absolute -left-12 top-0 bg-brand-blue text-white w-8 h-8 rounded-full flex items-center justify-center font-black text-xs border border-white shadow-md">3</div>
+                        <h4 class="font-display font-extrabold text-base text-brand-dark mb-2">Hot-Dip Zinc Galvanization</h4>
+                        <p class="text-xs text-slate-500 leading-relaxed">Precast steel trusses and frames receive complete immersion treatments, applying a heavy zinc protective barrier preventing subterranean rust oxidation.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Architectural Metal Sourcing Store Section -->
+    <section class="catalog-section py-16 md:py-24 bg-white border-b border-slate-200" id="store-section">
+        <div class="container mx-auto px-6 md:px-8">
+            <div class="section-header text-center mb-16 max-w-3xl mx-auto">
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-brand-dark mb-4 font-display">Phengile Engineering Store</h2>
+                <p class="text-brand-muted text-base">Select calibrated structural architectural components from our inventory below. Adjust parameters and add items to configure your project proposal brief.</p>
+            </div>
+            
+            <!-- Segmented Category Tab Controls -->
+            <div class="flex justify-center mb-12">
+                <div class="inline-flex p-1 bg-slate-100 rounded-md border border-slate-200/60 max-w-full overflow-x-auto">
+                    <button class="tab-btn active px-6 py-2.5 rounded-sm font-bold text-xs uppercase tracking-wider text-brand-muted transition-custom" onclick="switchCategory('aluminium', this)">Aluminium Windows</button>
+                    <button class="tab-btn px-6 py-2.5 rounded-sm font-bold text-xs uppercase tracking-wider text-brand-muted transition-custom" onclick="switchCategory('doors', this)">Architectural Doors</button>
+                    <button class="tab-btn px-6 py-2.5 rounded-sm font-bold text-xs uppercase tracking-wider text-brand-muted transition-custom" onclick="switchCategory('gates', this)">Steel Gates &amp; Trusses</button>
+                </div>
+            </div>
+
+            <!-- Highly Professional & Cleaner Products Grid -->
+            <div class="products-grid grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8" id="products-grid-target">
+                <!-- Loaded Dynamically via JS to sync with categories -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive Sourcing Cart & Logistics Estimator -->
+    <section class="calculator-section py-16 md:py-24 bg-brand-base border-b border-slate-200" id="proposal-builder">
+        <div class="container mx-auto px-6 md:px-8 calculator-grid grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+            
+            <!-- Sourcing Cart Configuration Panel -->
+            <div class="calc-form-container lg:col-span-7 bg-white rounded-lg border border-slate-200 p-12 shadow-md">
+                <h3 class="form-title text-2xl font-extrabold text-brand-dark mb-2">Live Sourcing &amp; Logistics Cart</h3>
+                <p class="form-desc text-sm text-brand-muted mb-10">Add components from the catalog above. Adjust quantities in real-time to compute structural transport payloads and custom itemized contract valuations.</p>
+                
+                <!-- Cart Items Container -->
+                <div class="form-group mb-8">
+                    <label class="block font-bold text-xs uppercase tracking-wider text-brand-dark mb-3">Selected Components</label>
+                    <div id="cart-items-container" class="flex flex-col gap-4">
+                        <!-- Loaded dynamically based on user selections -->
+                        <p class="text-brand-muted text-sm italic">Your spec list is currently empty. Browse the store above and click "Add to Quote" to populate your project parameters.</p>
+                    </div>
+                </div>
+
+                <!-- Logistic/Truck Payload Visualizer Block -->
+                <div class="logistic-visualizer pt-6 border-t border-slate-200">
+                    <label class="block font-bold text-xs uppercase tracking-wider text-brand-dark mb-3">Material Logistics Payload Tracker</label>
+                    <div class="truck-diagram flex items-center px-5 bg-brand-base border border-slate-200 rounded-sm h-20 gap-4">
+                        <!-- Delivery Truck Vector representation -->
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-brand-dark shrink-0">
+                            <path d="M14 18V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v11a1 1 0 0 0 1 1h2"></path>
+                            <path d="M15 18h1"></path>
+                            <circle cx="7.5" cy="18.5" r="2.5"></circle>
+                            <circle cx="17.5" cy="18.5" r="2.5"></circle>
+                            <path d="M16 8h4a2 2 0 0 1 2 2v7a1 1 0 0 1-1 1h-3"></path>
+                        </svg>
+                        <div class="truck-payload-bar-container flex-grow h-4 bg-slate-300 rounded-full overflow-hidden relative border border-slate-400">
+                            <div class="truck-payload-bar h-full bg-brand-blue rounded-full transition-custom" id="truck-payload-progress" style="width: 0%;"></div>
+                        </div>
+                        <span class="logistic-readout text-xs font-bold text-slate-500 uppercase tracking-wide" id="truck-payload-text">0.0 x Logistics Fleet</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Dynamic Project Specification Brief Card -->
+            <div class="spec-sheet-card lg:col-span-5 bg-brand-dark border-2 border-brand-blue rounded-lg p-12 shadow-lg text-white">
+                <div class="spec-sheet-header border-b border-brand-blue/30 pb-6 mb-6">
+                    <span class="spec-sheet-badge bg-brand-blue text-white px-3 py-1 rounded-sm text-[10px] font-extrabold uppercase tracking-widest inline-block mb-3">Phengile Engineering Proposal</span>
+                    <h3 class="spec-sheet-title text-2xl font-bold leading-tight" id="spec-out-system-name">Consolidated Sourcing List</h3>
+                    <p class="spec-sheet-subtitle text-brand-blue text-[10px] font-extrabold uppercase tracking-widest mt-1">📍 1212, CROWBROUGH PHASE 2, HARARE, ZIMBABWE</p>
+                </div>
+
+                <div class="spec-metrics-list flex flex-col gap-4 mb-6">
+                    <div class="spec-metric-row flex justify-between items-center text-sm">
+                        <span class="spec-metric-label text-slate-400">Total Unique Items</span>
+                        <span class="spec-metric-val font-bold" id="spec-out-area">0 Items</span>
+                    </div>
+                    <div class="spec-metric-row flex justify-between items-center text-sm">
+                        <span class="spec-metric-label text-slate-400">Total Component Count</span>
+                        <span class="spec-metric-val" id="spec-out-count">0 Units</span>
+                    </div>
+                    <div class="spec-metric-row flex justify-between items-center text-sm">
+                        <span class="spec-metric-label text-slate-400">Consolidated Material Mass</span>
+                        <span class="spec-metric-val" id="spec-out-mass">0.00 Tonnes</span>
+                    </div>
+                    <div class="spec-metric-row flex justify-between items-center text-sm">
+                        <span class="spec-metric-label text-slate-400 text-brand-blue">Structural Load-Bearing compliance</span>
+                        <span class="spec-metric-val" style="color: var(--accent-green); font-weight: bold;">SAZ Certified Structural</span>
+                    </div>
+                </div>
+
+                <div class="spec-selected-modifiers border-t border-b border-white/10 py-5 mb-6">
+                    <div class="spec-modifiers-title text-[10px] font-extrabold uppercase tracking-wider text-brand-blue mb-3">Itemized Quotation Details</div>
+                    <div class="spec-modifiers-list-container flex flex-col gap-3 max-h-[220px] overflow-y-auto pr-2 custom-scroll" id="spec-out-modifiers">
+                        <!-- Loaded dynamically -->
+                    </div>
+                </div>
+
+                <div class="spec-total-row flex justify-between items-baseline pt-6 border-t border-white/10">
+                    <span class="spec-total-label font-bold text-sm">Project Valuation Estimate:</span>
+                    <span class="spec-total-price text-3xl font-extrabold text-brand-blue" id="spec-out-total">$0.00</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sophisticated Portfolio masonry Gallery Section -->
+    <section class="portfolio-section py-16 md:py-24 bg-white border-b border-slate-200" id="portfolio">
+        <div class="container mx-auto px-6 md:px-8">
+            <div class="section-header text-center mb-16 max-w-3xl mx-auto">
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-brand-dark mb-4 font-display">Completed Structural Facades</h2>
+                <p class="text-brand-muted text-base">Explore our recent structural glazing and high-security precast steel works completed for premium estates across Harare.</p>
+            </div>
+
+            <!-- Masonry-like Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Project 1 -->
+                <div class="group relative overflow-hidden rounded-lg border border-slate-200 bg-brand-base aspect-square transition-custom hover:shadow-lg">
+                    <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=600&q=80" alt="Borrowdale Brooke luxury residential aluminium casements" class="w-full h-full object-cover transition-custom group-hover:scale-105" onerror="handleImageError(this, 'Borrowdale Brooke Glazing')">
+                    <div class="absolute inset-0 bg-gradient-to-t from-brand-dark/90 via-brand-dark/40 to-transparent p-8 flex flex-col justify-end opacity-0 group-hover:opacity-100 transition-custom">
+                        <span class="text-brand-blue text-[10px] font-extrabold uppercase tracking-widest mb-1">Residential Casing</span>
+                        <h4 class="text-white font-display font-bold text-lg mb-2">Borrowdale Brooke Glazing</h4>
+                        <p class="text-slate-300 text-xs leading-relaxed">Complete refitting of high-wind casement windows and double-glazed thermal patio doors.</p>
+                    </div>
+                </div>
+                <!-- Project 2 -->
+                <div class="group relative overflow-hidden rounded-lg border border-slate-200 bg-brand-base aspect-square transition-custom hover:shadow-lg">
+                    <img src="https://images.unsplash.com/photo-1590490360182-c33d57733427?auto=format&fit=crop&w=600&q=80" alt="Glen Lorne structural steel entrance gate design" class="w-full h-full object-cover transition-custom group-hover:scale-105" onerror="handleImageError(this, 'Glen Lorne Steel Portal')">
+                    <div class="absolute inset-0 bg-gradient-to-t from-brand-dark/90 via-brand-dark/40 to-transparent p-8 flex flex-col justify-end opacity-0 group-hover:opacity-100 transition-custom">
+                        <span class="text-brand-blue text-[10px] font-extrabold uppercase tracking-widest mb-1">Industrial Gate</span>
+                        <h4 class="text-white font-display font-bold text-lg mb-2">Glen Lorne Cantilever Portal</h4>
+                        <p class="text-slate-300 text-xs leading-relaxed">3.5-meter hot-dip galvanized security barrier with integrated automated track glide guides.</p>
+                    </div>
+                </div>
+                <!-- Project 3 -->
+                <div class="group relative overflow-hidden rounded-lg border border-slate-200 bg-brand-base aspect-square transition-custom hover:shadow-lg">
+                    <img src="https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&w=600&q=80" alt="Workington warehouse structural steel roof trusses" class="w-full h-full object-cover transition-custom group-hover:scale-105" onerror="handleImageError(this, 'Workington Roof Trusses')">
+                    <div class="absolute inset-0 bg-gradient-to-t from-brand-dark/90 via-brand-dark/40 to-transparent p-8 flex flex-col justify-end opacity-0 group-hover:opacity-100 transition-custom">
+                        <span class="text-brand-blue text-[10px] font-extrabold uppercase tracking-widest mb-1">Pre-fabricated Truss</span>
+                        <h4 class="text-white font-display font-bold text-lg mb-2">Workington Warehouse Frame</h4>
+                        <p class="text-slate-300 text-xs leading-relaxed">Complete structural steel truss frame design, welded to AWS D1.1 specifications for heavy loading.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- High-Impact Testimonials Section -->
+    <section class="testimonials-section py-16 md:py-24 bg-brand-base border-b border-slate-200">
+        <div class="container mx-auto px-6 md:px-8">
+            <div class="section-header text-center mb-16 max-w-3xl mx-auto">
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-brand-dark mb-4 font-display">Client Validation</h2>
+                <p class="text-brand-muted text-base">Hear from Harare's professional developers and homeowners experiencing our absolute metals durability standards.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <!-- Testimonial 1 -->
+                <div class="bg-white p-10 rounded-lg border border-slate-200 shadow-sm flex flex-col gap-6 relative">
+                    <div class="absolute right-10 top-10 text-brand-blue/10 font-serif font-black text-7xl select-none">“</div>
+                    <div class="flex gap-1 text-brand-blue">
+                        <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                        <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                        <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                        <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                        <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                    </div>
+                    <p class="text-sm text-slate-500 leading-relaxed italic">
+                        "Phengile structural steel team fabricated 45 tons of pre-engineered roof trusses for our Workington industrial complex. The miter welding alignments complied exactly with our structural engineer's blueprints."
+                    </p>
+                    <div class="flex items-center gap-4 border-t border-slate-100 pt-6">
+                        <div class="flex flex-col">
+                            <span class="font-display font-extrabold text-sm text-brand-dark">Eng. T. Chigwada</span>
+                            <span class="text-[10px] text-slate-400 font-bold uppercase tracking-wider">Apex Construction Zimbabwe</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Testimonial 2 -->
+                <div class="bg-white p-10 rounded-lg border border-slate-200 shadow-sm flex flex-col gap-6 relative">
+                    <div class="absolute right-10 top-10 text-brand-blue/10 font-serif font-black text-7xl select-none">“</div>
+                    <div class="flex gap-1 text-brand-blue">
+                        <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                        <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                        <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                        <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                        <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                    </div>
+                    <p class="text-sm text-slate-500 leading-relaxed italic">
+                        "The double-glazed aluminium casements on our Burnside residence have totally transformed our sound and thermal insulation. Zero noise from the street, and the anodized charcoal finish looks incredibly expensive."
+                    </p>
+                    <div class="flex items-center gap-4 border-t border-slate-100 pt-6">
+                        <div class="flex flex-col">
+                            <span class="font-display font-extrabold text-sm text-brand-dark">Mrs. S. Marange</span>
+                            <span class="text-[10px] text-slate-400 font-bold uppercase tracking-wider">Burnside Estate Residence</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Structural FAQ Section (Cleaner, Non-Boring Layout) -->
+    <section class="faq-section py-16 md:py-24 bg-white border-b border-slate-200">
+        <div class="container mx-auto px-6 md:px-8">
+            <div class="section-header text-center mb-16 max-w-3xl mx-auto">
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-brand-dark mb-4 font-display">Technical Inquiries</h2>
+                <p class="text-brand-muted text-base">Key operational variables answered clearly by our senior metals engineering supervisors.</p>
+            </div>
+
+            <div class="max-w-4xl mx-auto flex flex-col gap-5">
+                <div class="border border-slate-200 rounded-lg p-6 bg-brand-base">
+                    <h4 class="font-display font-extrabold text-sm text-brand-dark mb-2">What anodized thickness profiles do you supply?</h4>
+                    <p class="text-xs text-slate-500 leading-relaxed">Our residential casement window extrusions use a standard 2.2mm anodized profile wall thickness, calibrated to resist Harare's severe seasonal wind loads. Custom industrial frames can be calibrated up to 2.8mm thickness.</p>
+                </div>
+                <div class="border border-slate-200 rounded-lg p-6 bg-brand-base">
+                    <h4 class="font-display font-extrabold text-sm text-brand-dark mb-2">Do you execute post-welding hot-dip galvanization?</h4>
+                    <p class="text-xs text-slate-500 leading-relaxed">Yes. All structural steel components (including pre-fabricated roof trusses, cantilever gate frames, and heavy balustrades) receive full hot-dip zinc immersion to ensure long-lasting anti-corrosive resistance.</p>
+                </div>
+                <div class="border border-slate-200 rounded-lg p-6 bg-brand-base">
+                    <h4 class="font-display font-extrabold text-sm text-brand-dark mb-2">What SAZ wind-load thresholds do your glass windows sustain?</h4>
+                    <p class="text-xs text-slate-500 leading-relaxed">All Phengile architectural installations are engineered to withstand a peak pressure deflection limit of 3.5 kPa, fully satisfying SAZ ZWS high-velocity standards.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Secure Sourcing Inquiries Block & Dual WhatsApp Channels -->
+    <section class="contact-section py-16 md:py-24 bg-brand-base" id="contact">
+        <div class="container mx-auto px-6 md:px-8 contact-grid grid grid-cols-1 lg:grid-cols-12 gap-16">
+            <div class="contact-info lg:col-span-5 flex flex-col gap-7">
+                <h2 class="contact-title text-3xl font-extrabold text-brand-dark">Confirm Your Project Sourcing</h2>
+                <p class="contact-desc text-brand-muted text-base leading-relaxed">
+                    Your area metrics and structural components compile instantly below. Fill in your details and export directly via our active Harare WhatsApp desks or our primary contact form.
+                </p>
+                
+                <div class="location-specs bg-white border border-slate-200 rounded-lg p-10">
+                    <h3 class="location-title text-xl font-extrabold text-brand-dark mb-3">Phengile Engineering Support</h3>
+                    <p class="location-detail text-sm text-brand-muted leading-relaxed">
+                        <strong>Showroom Yard:</strong> 1212, Crowbrough Phase 2, Harare, Zimbabwe<br>
+                        <strong>Direct Client Support Desk:</strong> +263 77 210 5166
+                    </p>
+                </div>
+            </div>
+
+            <div class="lg:col-span-7">
+                <form class="contact-form flex flex-col gap-6 bg-white p-10 border border-slate-200 rounded-lg shadow-sm" onsubmit="handleFormSubmission(event)">
+                    <div class="form-row grid grid-cols-1 sm:grid-cols-2 gap-5">
+                        <div class="form-group flex flex-col gap-2">
+                            <label for="contact-name" class="font-bold text-xs uppercase tracking-wider text-brand-dark">Architect / Client Name</label>
+                            <input type="text" id="contact-name" class="form-input p-4 border border-slate-200 rounded-sm bg-brand-base text-brand-dark font-medium" placeholder="e.g., Tinashe Makoni" required>
+                        </div>
+                        <div class="form-group flex flex-col gap-2">
+                            <label for="contact-email" class="font-bold text-xs uppercase tracking-wider text-brand-dark">Professional Email Address</label>
+                            <input type="email" id="contact-email" class="form-input p-4 border border-slate-200 rounded-sm bg-brand-base text-brand-dark font-medium" placeholder="e.g., procurement@makonibuilders.co.zw" required>
+                        </div>
+                    </div>
+                    
+                    <div class="form-group flex flex-col gap-2">
+                        <label for="contact-phone" class="font-bold text-xs uppercase tracking-wider text-brand-dark">Direct Contact / Mobile</label>
+                        <input type="tel" id="contact-phone" class="form-input p-4 border border-slate-200 rounded-sm bg-brand-base text-brand-dark font-medium" placeholder="e.g., +263 77 210 5166" required>
+                    </div>
+
+                    <div class="form-group flex flex-col gap-2">
+                        <label for="contact-spec-text" class="font-bold text-xs uppercase tracking-wider text-brand-dark">Consolidated Project Specifications Brief</label>
+                        <textarea id="contact-spec-text" class="form-input p-4 border border-slate-200 rounded-sm bg-brand-base text-brand-dark textarea-input font-medium" readonly aria-label="Compiled procurement specifications description"></textarea>
+                    </div>
+
+                    <div class="exporter-group flex flex-col gap-4 mt-3">
+                        <button type="submit" class="btn-submit bg-brand-blue text-white font-extrabold py-4 px-7 rounded-sm flex items-center justify-center gap-3 transition-custom cursor-pointer w-full text-sm shadow-md">Submit Official RFQ Proposal</button>
+                        
+                        <div class="whatsapp-channels-title text-xs font-extrabold uppercase tracking-widest text-brand-muted mt-4">Instant Hotlines</div>
+                        <div class="whatsapp-grid grid grid-cols-1 sm:grid-cols-2 gap-5">
+                            <button type="button" class="btn-whatsapp-direct col-span-2 bg-[#25d366] text-white font-extrabold py-4 px-6 rounded-sm flex items-center justify-center gap-2 transition-custom cursor-pointer text-sm shadow-md" onclick="exportToWhatsApp('263772105166')">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946C.06 5.348 5.397.01 12.008.01c3.202.001 6.212 1.246 8.477 3.514 2.266 2.268 3.507 5.28 3.505 8.484-.004 6.657-5.34 11.997-11.953 11.997-2.005-.001-3.973-.502-5.717-1.456L0 24zm6.59-4.846c1.6.95 3.188 1.449 4.625 1.451 5.437.002 9.861-4.417 9.864-9.86.002-2.637-1.023-5.115-2.883-6.978C16.393 1.905 13.91 1.02 11.278 1.02 5.84 1.02 1.41 5.44 1.407 10.88c-.001 1.516.401 3.003 1.166 4.3l-.38 1.386 1.451-1.407-.11.196zm12.353-7.558c-.305-.152-1.808-.891-2.087-.992-.28-.102-.483-.153-.686.152-.203.305-.787.992-.965 1.194-.177.203-.355.228-.66.076-.305-.152-1.287-.475-2.451-1.514-.906-.808-1.517-1.806-1.695-2.11-.178-.306-.019-.471.133-.622.137-.136.305-.355.457-.533.153-.178.203-.305.305-.508.102-.203.05-.381-.025-.533-.076-.152-.686-1.653-.94-2.263-.247-.595-.5-.514-.686-.523-.178-.008-.381-.01-.584-.01-.203 0-.533.076-.813.381-.28.305-1.066 1.042-1.066 2.541 0 1.498 1.091 2.946 1.243 3.15.153.203 2.148 3.28 5.203 4.6 1.554.67 2.164.78 2.927.671.748-.108 1.808-.737 2.063-1.448.254-.711.254-1.321.178-1.448-.076-.127-.28-.203-.585-.356z"/></svg>
+                                Export Specifications to WhatsApp Hotline
+                            </button>
+                        </div>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Structural Footer -->
+    <footer class="footer bg-brand-dark text-slate-400 py-16 border-t border-brand-blue/20">
+        <div class="container mx-auto px-6 md:px-8 footer-grid grid grid-cols-1 md:grid-cols-3 gap-20 mb-12">
+            <div class="footer-brand flex flex-col gap-5">
+                <div class="footer-logo-block w-48">
+                    <!-- Footer Logo Render -->
+                    <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" class="w-16 h-16 shrink-0">
+                        <circle cx="100" cy="100" r="95" fill="none" stroke="#ffffff" stroke-width="2.5" />
+                        <g transform="translate(0, 5)">
+                            <path d="M 64 34 L 99 26 L 99 114 L 64 105 Z" fill="none" stroke="#ffffff" stroke-width="6.5" stroke-linejoin="round" />
+                            <circle cx="88" cy="71" r="5.5" fill="#0a5cd6" />
+                            <path d="M 103 26 L 136 34 L 136 105 L 103 114 Z" fill="none" stroke="#ffffff" stroke-width="6.5" stroke-linejoin="round" />
+                            <path d="M 103 68 L 136 68" stroke="#ffffff" stroke-width="6.5" />
+                            <path d="M 120 30 L 120 109" stroke="#ffffff" stroke-width="6.5" />
+                        </g>
+                    </svg>
+                </div>
+                <p class="text-sm leading-relaxed">Premium processed structural aluminium casings and industrial steel frames. Manufactured under strict ISO calibration standards in Harare, Zimbabwe.</p>
+            </div>
+            <div>
+                <h4 class="footer-col-title text-sm font-extrabold uppercase tracking-widest text-white mb-7">Primary Specialties</h4>
+                <div class="footer-links flex flex-col gap-4 text-sm">
+                    <span class="footer-link hover:text-white transition-custom cursor-pointer">Structural Steel Trusses</span>
+                    <span class="footer-link hover:text-white transition-custom cursor-pointer">Anodized Aluminium Casements</span>
+                    <span class="footer-link hover:text-white transition-custom cursor-pointer">Heavy Industrial Security Gates</span>
+                    <span class="footer-link hover:text-white transition-custom cursor-pointer">Anti-Corrosive Balustrades</span>
+                </div>
+            </div>
+            <div>
+                <h4 class="footer-col-title text-sm font-extrabold uppercase tracking-widest text-white mb-7">Harare Operations</h4>
+                <div class="footer-links flex flex-col gap-4 text-sm">
+                    <span class="footer-link">ZWS Wind-Load Compliant</span>
+                    <span class="footer-link">Full Post-Welding Hot-Dip Galvanization</span>
+                    <span class="footer-link">1212, Crowbrough Phase 2, Harare</span>
+                </div>
+            </div>
+        </div>
+        <div class="container mx-auto px-6 md:px-8 footer-bottom border-t border-white/10 pt-10 flex flex-col sm:flex-row justify-between items-center text-xs text-slate-500 gap-5">
+            <span>© 2026 Phengile Aluminium &amp; Steel Engineerings. All rights reserved.</span>
+            <span>📍 1212, CROWBROUGH PHASE 2, HARARE, ZIMBABWE</span>
+        </div>
+    </footer>
+
+    <!-- Native Interactivity Scripting -->
+    <script>
+        // Before/After comparison slider control trigger
+        const sliderRange = document.getElementById('slider-range');
+        const sliderAfter = document.getElementById('slider-after');
+        const sliderLine = document.getElementById('slider-line');
+
+        sliderRange.addEventListener('input', function(e) {
+            const val = e.target.value;
+            sliderAfter.style.width = `${val}%`;
+            sliderLine.style.left = `${val}%`;
+        });
+
+        // Catalog Categories Database (Precise Architectural Sourcing Model)
+        const CATALOG_DATABASE = {
+            aluminium: [
+                { id: 'al_window_cas', name: 'Aluminium Casement Window', rate: 140, weight: 0.025, specs: { 'Anodized': 'Calibrated profile Run', 'Guage': '2.2mm Wall Thickness', 'Class': 'SAZ ZWS Certified' }, img: 'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=600&q=80' },
+                { id: 'al_slide_ patio', name: 'Sliding Patio Casing Door', rate: 210, specs: { 'Tracks': 'Stainless Steel Guides', 'Guage': '2.4mm Extrusions', 'Material': 'insulating double seal' }, img: '' },
+                { id: 'al_cas_arch', name: 'Premium Arch Casement Window', rate: 250, specs: { 'Anodized': 'Curved Profile calibration', 'Guage': '2.2mm Wall Thickness', 'Class': 'SAZ ZWS Certified' }, img: '' },
+                { id: 'al_trans_facade', name: 'Translucent Façade Mullion', rate: 280, specs: { 'Wind-Load': '3.5 kPa deflection limit', 'Material': 'Double-Glazed Casing', 'Thickness': '80mm overall frame' }, img: '' }
+            ],
+            doors: [
+                { id: 'dr_pivot_steel', name: 'Heavy Pivot Steel Entrance Door', rate: 450, specs: { 'Pivot': 'Vibration Absorbing Bearing', 'Plates': '3mm Welded Facade Plate', 'Finish': 'Anti-Corrosive Epoxy' }, img: '' },
+                { id: 'dr_slide_patio', name: 'Aluminium Multi-Slide Track Door', rate: 580, specs: { 'Tracks': 'Triple-Lock Glide Track', 'Guage': '2.4mm Extrusions', 'Material': 'Insulated Argon Gas Space' }, img: '' },
+                { id: 'dr_balustrade', name: 'Anodized Balustrade Rails', rate: 120, specs: { 'Joints': 'Seamless Internal Anchor', 'Finish': 'ASTM 5B Powder Adhesion', 'Standard': 'AWS D1.1 Compliance' }, img: '' },
+                { id: 'dr_security_scr', name: 'High-Tensile Security Screen', rate: 320, specs: { 'Material': 'TIG Welded Steel Mesh', 'Latch': 'Muti-Point Interlocking', 'Guage': '4.0mm heavy wire mesh' }, img: '' }
+            ],
+            gates: [
+                { id: 'gt_driveway_hvy', name: 'Heavy Industrial Driveway Gate', rate: 1250, specs: { 'Weld': '410 MPa shear resistance', 'Plates': '3.5mm CNC Laser Plate', 'Finish': 'Hot-Dip Galvanized Coating' }, img: '' },
+                { id: 'gt_cantilever', name: 'Cantilever Automatic Sliding Gate', rate: 1450, specs: { 'Guide': 'Heavy-Duty Roller Carriage', 'Motor': 'Automated Limit Switch', 'Weld': '410 MPa shear resistance' }, img: '' },
+                { id: 'gt_roof_truss', name: 'Structural Steel Roof Truss run', rate: 85, specs: { 'Material': 'Pre-fabricated I-Beam profiles', 'Compliance': 'SAZ ZWS Structural Certified', 'Joints': 'Heavy Gusset Plate Connection' }, img: '' },
+                { id: 'gt_balcony_frame', name: 'Precast Balcony Steel Frame', rate: 850, specs: { 'Weld': 'AWS D1.1 Structural Standard', 'Load': '3.5 kPa deflection limit', 'Finish': 'Anti-Corrosive Powder coat' }, img: '' }
+            ]
+        };
+
+        let currentCategory = 'aluminium';
+
+        // Custom Sourcing Cart State Engine (Widescreen Spec-focused remodel)
+        const STATE = {
+            cart: []
+        };
+
+        function switchCategory(catKey, btnEl) {
+            currentCategory = catKey;
+            
+            // Sync UI active tab
+            document.querySelectorAll('.tab-btn').forEach(btn => btn.classList.remove('active'));
+            btnEl.classList.add('active');
+
+            renderProducts();
+        }
+
+        function renderProducts() {
+            const grid = document.getElementById('products-grid-target');
+            grid.innerHTML = '';
+
+            const list = CATALOG_DATABASE[currentCategory];
+            list.forEach(p => {
+                const card = document.createElement('div');
+                card.className = 'product-card bg-brand-base border border-slate-200 rounded-lg overflow-hidden flex flex-col transition-custom hover:border-brand-blue hover:shadow-lg';
+                card.innerHTML = `
+                    <div class="product-img-wrapper relative aspect-[4/3] bg-brand-dark overflow-hidden">
+                        <img src="${p.img}" alt="${p.name}" width="300" height="220" class="w-full h-full object-cover transition-custom hover:scale-105" onerror="handleImageError(this, '${p.name}')">
+                    </div>
+                    <div class="product-content p-6 flex flex-col flex-grow gap-4">
+                        <h4 class="product-title font-display font-extrabold text-sm text-brand-dark">${p.name}</h4>
+                        <div class="product-specs flex flex-col gap-2 text-xs text-brand-muted flex-grow">
+                            ${Object.entries(p.specs).map(([lbl, val]) => `
+                                <div class="flex justify-between border-b border-slate-100 pb-1">
+                                    <strong class="text-slate-500">${lbl}</strong>
+                                    <span>${val}</span>
+                                </div>
+                            `).join('')}
+                        </div>
+                        <div class="product-meta flex justify-between items-center border-t border-slate-150 pt-4 mt-2">
+                            <div class="product-rate font-display font-black text-sm text-brand-blue">$${p.rate.toFixed(2)}</div>
+                            <button type="button" class="btn-add-spec border border-brand-blue text-brand-blue bg-transparent px-4 py-2 rounded-sm text-xs font-extrabold hover:bg-brand-blue hover:text-white transition-custom" onclick="addProductToSourcingCart('${p.id}', '${currentCategory}')">Add to Quote</button>
+                        </div>
+                    </div>
+                `;
+                grid.appendChild(card);
+            });
+        }
+
+        function addProductToSourcingCart(productId, catKey) {
+            const catalogList = CATALOG_DATABASE[catKey];
+            const product = catalogList.find(p => p.id === productId);
+            if (!product) return;
+
+            const cartItemIndex = STATE.cart.findIndex(item => item.id === productId);
+            if (cartItemIndex > -1) {
+                STATE.cart[cartItemIndex].quantity += 1;
+            } else {
+                STATE.cart.push({
+                    id: product.id,
+                    name: product.name,
+                    price: product.rate,
+                    weight: product.weight || 0.035, // default estimated 35kg mass per sqm/unit
+                    quantity: 1
+                });
+            }
+
+            // Smooth scroll to quote builder automatically to focus conversion flow
+            document.getElementById('proposal-builder').scrollIntoView({ behavior: 'smooth' });
+            updateProposalOutputs();
+        }
+
+        function updateCartQuantity(productId, change) {
+            const itemIndex = STATE.cart.findIndex(item => item.id === productId);
+            if (itemIndex > -1) {
+                STATE.cart[itemIndex].quantity += change;
+                if (STATE.cart[itemIndex].quantity <= 0) {
+                    STATE.cart.splice(itemIndex, 1);
+                }
+                updateProposalOutputs();
+            }
+        }
+
+        // Texture Finish Customizer Simulator
+        function selectPattern(patternKey) {
+            document.querySelectorAll('.pattern-card-option').forEach(card => card.classList.remove('active'));
+            document.getElementById(`pattern-${patternKey}`).classList.add('active');
+
+            const targetSvgPattern = document.getElementById('svg-pattern-target');
+            targetSvgPattern.setAttribute('fill', `url(#pat-${patternKey})`);
+        }
+
+        function setPatternColor(hexColor) {
+            document.querySelectorAll('.color-dot').forEach(dot => dot.classList.remove('active'));
+            if(hexColor === '#111827') document.getElementById('color-charcoal').classList.add('active');
+            if(hexColor === '#0a5cd6') document.getElementById('color-sage').classList.add('active');
+
+            // Apply fill styles to inline SVG paths
+            for (let i = 1; i <= 8; i++) {
+                const el = document.getElementById(`hb-path-${i}`);
+                if (el) el.setAttribute('stroke', hexColor);
+            }
+            for (let i = 1; i <= 2; i++) {
+                const el = document.getElementById(`st-path-${i}`);
+                if (el) el.setAttribute('stroke', hexColor);
+            }
+            for (let i = 1; i <= 12; i++) {
+                const el = document.getElementById(`bw-path-${i}`);
+                if (el) el.setAttribute('stroke', hexColor);
+            }
+        }
+
+        function setPatternScale(thickness) {
+            document.querySelectorAll('.thickness-pill').forEach(pill => pill.classList.remove('active'));
+            if(thickness === 300) document.getElementById('thick-300').classList.add('active');
+            if(thickness === 600) document.getElementById('thick-600').classList.add('active');
+
+            const scaleVal = thickness === 300 ? 1.0 : 1.35;
+            document.getElementById('pat-herringbone').setAttribute('patternTransform', `scale(${scaleVal}) rotate(45)`);
+            document.getElementById('pat-diagonal').setAttribute('patternTransform', `scale(${scaleVal})`);
+            document.getElementById('pat-seamless').setAttribute('patternTransform', `scale(${scaleVal})`);
+        }
+
+        function updateProposalOutputs() {
+            let totalValuation = 0;
+            let totalWeightTonnes = 0;
+            let totalUnits = 0;
+
+            const specListContainer = document.getElementById('spec-out-modifiers');
+            const cartItemsContainer = document.getElementById('cart-items-container');
+
+            specListContainer.innerHTML = '';
+            cartItemsContainer.innerHTML = '';
+
+            if (STATE.cart.length === 0) {
+                specListContainer.innerHTML = '<div class="spec-modifier-item"><span>No additional components selected</span><span>$0.00</span></div>';
+                cartItemsContainer.innerHTML = '<p class="text-brand-muted text-sm italic">Your spec list is currently empty. Browse the store above and click "Add to Quote" to populate your project parameters.</p>';
+            } else {
+                STATE.cart.forEach(item => {
+                    const itemTotal = item.price * item.quantity;
+                    const itemWeight = item.weight * item.quantity;
+
+                    totalValuation += itemTotal;
+                    totalWeightTonnes += itemWeight;
+                    totalUnits += item.quantity;
+
+                    // Render in Sourcing Cart configuration panel
+                    const cartRow = document.createElement('div');
+                    cartRow.className = 'flex justify-between items-center bg-brand-base border border-slate-200 p-4 rounded-md';
+                    cartRow.innerHTML = `
+                        <div class="flex flex-col gap-1">
+                            <span class="font-extrabold text-sm text-brand-dark">${item.name}</span>
+                            <span class="text-xs text-brand-muted">$${item.price.toFixed(2)} / unit • Total mass: ${(itemWeight).toFixed(3)}T</span>
+                        </div>
+                        <div class="flex items-center gap-3">
+                            <button type="button" class="w-8 h-8 rounded-full border border-slate-300 flex items-center justify-center font-bold text-sm bg-white text-brand-dark hover:bg-slate-50 transition-custom" onclick="updateCartQuantity('${item.id}', -1)">-</button>
+                            <span class="font-bold text-sm">${item.quantity}</span>
+                            <button type="button" class="w-8 h-8 rounded-full border border-slate-300 flex items-center justify-center font-bold text-sm bg-white text-brand-dark hover:bg-slate-50 transition-custom" onclick="updateCartQuantity('${item.id}', 1)">+</button>
+                        </div>
+                    `;
+                    cartItemsContainer.appendChild(cartRow);
+
+                    // Render in dynamic blueprint proposal
+                    const specRow = document.createElement('div');
+                    specRow.className = 'spec-modifier-item';
+                    specRow.innerHTML = `<span>+ ${item.name} (x${item.quantity})</span><span>$${itemTotal.toFixed(2)}</span>`;
+                    specListContainer.appendChild(specRow);
+                });
+            }
+
+            // Estimate timeline based on weight and units
+            let calculatedDays = 3;
+            if (totalUnits > 3) {
+                calculatedDays += Math.floor(totalUnits / 2);
+            }
+
+            // Logistics / Truck Payload calculations
+            const payloadCapacity = 3.0; // 3 Tonne light-duty truck limit
+            const requiredFleets = (totalWeightTonnes / payloadCapacity).toFixed(1);
+            const payloadPercentage = Math.min((totalWeightTonnes / payloadCapacity) * 100, 100);
+
+            document.getElementById('truck-payload-progress').style.width = `${payloadPercentage}%`;
+            document.getElementById('truck-payload-text').textContent = `${requiredFleets} x Fleet Vehicles Required`;
+
+            // Sync structural displays
+            document.getElementById('spec-out-area').textContent = `${STATE.cart.length} Unique Lines`;
+            document.getElementById('spec-out-count').textContent = `${totalUnits} Units Total`;
+            document.getElementById('spec-out-mass').textContent = `${totalWeightTonnes.toFixed(3)} Tonnes`;
+            document.getElementById('spec-out-days').textContent = `${calculatedDays} Business Days`;
+            document.getElementById('spec-out-total').textContent = `$${totalValuation.toFixed(2)}`;
+
+            // Formulate RFQ summary script
+            const cartTextBrief = STATE.cart.map(item => `• ${item.name} (x${item.quantity}) - $${(item.price * item.quantity).toFixed(2)}`).join('\n') || 'None';
+            const procurementSummaryText = `PHENGILE SOURCING BRIEF PROPOSAL:
+Consolidated Equipment Order List:
+${cartTextBrief}
+-------------------------------------------------
+Est. Sourced Components Count: ${totalUnits} Units
+Est. Consolidated Dead Weight: ${totalWeightTonnes.toFixed(3)} Tonnes
+Est. Project Logistics & Dispatch: ${requiredFleets} Fleet Flatbeds
+Required SAZ Deflection Verification Days: ${calculatedDays} Working Days
+-------------------------------------------------
+Itemized Total Projected Contract Price: $${totalValuation.toFixed(2)}`;
+
+            document.getElementById('contact-spec-text').value = procurementSummaryText;
+        }
+
+        // WhatsApp direct link generator using Zimbabwe lines
+        function exportToWhatsApp(mobileChannelNumber) {
+            const rawSpecBrief = document.getElementById('contact-spec-text').value;
+            const clientName = document.getElementById('contact-name').value || 'Prospective Project Partner';
+            
+            const messageString = `Dear Phengile Sales Team, I have compiled my order specifications via your Sourcing Portal. Please review the details:\n\nClient Name: ${clientName}\n\n${rawSpecBrief}`;
+            
+            const finalUrl = `https://wa.me/${mobileChannelNumber}?text=${encodeURIComponent(messageString)}`;
+            window.open(finalUrl, '_blank');
+        }
+
+        function handleFormSubmission(event) {
+            event.preventDefault();
+            const clientName = document.getElementById('contact-name').value;
+            const clientEmail = document.getElementById('contact-email').value;
+            
+            alert(`Thank you, ${clientName}. Your detailed project bid specifications have been compiled. A technical estimators representative will follow up with you at ${clientEmail} shortly.`);
+        }
+
+        // Dynamic CAD blueprint offline visual fallback generator (Engineering Blue theme blueprint)
+        function handleImageError(imageEl, blockTitle) {
+            imageEl.onerror = null; // Prevent loop
+            const width = imageEl.getAttribute('width') || 600;
+            const height = imageEl.getAttribute('height') || 450;
+            
+            const rawSvg = `
+                <svg viewBox="0 0 ${width} ${height}" xmlns="http://www.w3.org/2000/svg" style="background:#000f40; border:2px solid #0a5cd6; width:100%; height:100%; display:block; box-sizing:border-box;">
+                    <defs>
+                        <pattern id="cad-grid-err" width="30" height="30" patternUnits="userSpaceOnUse">
+                            <path d="M 30 0 L 0 0 0 30" fill="none" stroke="rgba(255, 255, 255, 0.05)" stroke-width="0.8"/>
+                        </pattern>
+                    </defs>
+                    <rect width="100%" height="100%" fill="url(#cad-grid-err)" />
+                    
+                    <!-- Structural alignment boundaries -->
+                    <rect x="20" y="20" width="${width - 40}" height="${height - 40}" fill="none" stroke="rgba(255, 255, 255, 0.25)" stroke-width="1.2" />
+                    <line x1="0" y1="${height / 2}" x2="${width}" y2="${height / 2}" stroke="rgba(10, 92, 214, 0.35)" stroke-dasharray="4 4" stroke-width="1"/>
+                    <line x1="${width / 2}" y1="0" x2="${width / 2}" y2="${height}" stroke="rgba(10, 92, 214, 0.35)" stroke-dasharray="4 4" stroke-width="1"/>
+                    
+                    <!-- Vector drafting cross-hairs -->
+                    <g stroke="#ffffff" stroke-width="1.2" fill="none" opacity="0.5">
+                        <rect x="80" y="80" width="${width - 160}" height="${height - 160}" />
+                        <circle cx="${width / 2}" cy="${height / 2}" r="50" />
+                        <path d="M 50 50 L 100 50 M 50 50 L 50 100" />
+                    </g>
+                    
+                    <!-- Structural detail labeling -->
+                    <text x="40" y="55" fill="#0a5cd6" font-family="'Sora', sans-serif" font-size="10" font-weight="800" letter-spacing="1.5">CAD SECTION DETAIL</text>
+                    <text x="40" y="80" fill="#ffffff" font-family="'Sora', sans-serif" font-size="18" font-weight="800">${blockTitle.toUpperCase()}</text>
+                    <text x="40" y="98" fill="#cbd5e1" font-family="'Inter', sans-serif" font-size="10">PHENGILE ALUMINIUM &amp; STEEL • SAZ CALIBRATED SYSTEM</text>
+                    
+                    <text x="${width - 40}" y="${height - 35}" fill="rgba(255, 255, 255, 0.3)" font-family="monospace" font-size="8" text-anchor="end">CAD_STRUCTURAL_PROPOSAL_A03</text>
+                </svg>
+            `;
+            
+            imageEl.src = 'data:image/svg+xml;utf8,' + encodeURIComponent(rawSvg);
+        }
+
+        // Initialize state on page load
+        window.addEventListener('DOMContentLoaded', () => {
+            switchCategory('aluminium', document.querySelector('.tab-btn'));
+            updateProposalOutputs();
+            lucide.createIcons();
+        });
+    </script>
+</body>
+</html>
